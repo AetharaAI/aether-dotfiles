@@ -1,0 +1,22 @@
+version: 1
+package: PROJECT_STATE
+purpose: repo_local_machine_readable_project_state
+read_order:
+  - PROJECT_STATE/AI/current-state.yaml
+  - PROJECT_STATE/AI/runtime-contracts.yaml
+  - PROJECT_STATE/AI/repo-map.yaml
+human_context:
+  architecture: PROJECT_STATE/HUMAN/Architecture-Overview.md
+  runtime: PROJECT_STATE/HUMAN/Runtime-Contracts.md
+  changelog: PROJECT_STATE/HUMAN/Changelog.md
+bootstrap_templates:
+  agents: PROJECT_STATE/BOOTSTRAP/AGENTS.md
+  memory: PROJECT_STATE/BOOTSTRAP/MEMORY.md
+  claude: PROJECT_STATE/BOOTSTRAP/CLAUDE.md
+  gemini: PROJECT_STATE/BOOTSTRAP/GEMINI.md
+  aether: PROJECT_STATE/BOOTSTRAP/AETHER.md
+rules:
+  no_secrets: true
+  update_last_updated_first: true
+  current_truth_lives_in_ai_docs: true
+  human_docs_explain_not_declare: true

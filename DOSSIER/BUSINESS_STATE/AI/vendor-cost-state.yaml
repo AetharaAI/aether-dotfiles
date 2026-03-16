@@ -1,0 +1,9 @@
+version: 1
+vendor_cost_state:
+  economic_usage_tracking_required: true
+  credit_masking_is_not_zero_cost: true
+  tracked_files:
+    - finance/vendor-registry.md
+    - finance/node-cost-tracker.md
+    - finance/expense-ledger-template.csv
+    - finance/monthly-close-checklist.md

@@ -1,0 +1,58 @@
+# config.template.yaml
+# Purpose: practical LiteLLM proxy starter config for self-hosted gateway use.
+# Usage: mount this into the LiteLLM container and pass `--config /app/config.yaml`.
+#
+# Source note: key names and layout below were checked against docs.litellm.ai on
+# 2026-03-09. The exact provider model IDs and auth env vars still need to match
+# your account and provider setup.
+
+model_list:
+  # Friendly alias your apps call. Keep aliases stable even if the backing model changes.
+  - model_name: gpt-4o
+    litellm_params:
+      # Backing provider model. LiteLLM normalizes many providers behind one API.
+      model: openai/gpt-4o
+      api_key: os.environ/OPENAI_API_KEY
+
+  - model_name: claude-sonnet
+    litellm_params:
+      # Replace with the current Anthropic model ID you actually intend to expose.
+      model: anthropic/your-anthropic-model
+      api_key: os.environ/ANTHROPIC_API_KEY
+
+  - model_name: llama-fast
+    litellm_params:
+      # Example local OpenAI-compatible upstream such as vLLM, llama.cpp server, or Ollama bridge.
+      model: openai/local-model
+      api_base: http://host.docker.internal:8000/v1
+      api_key: os.environ/LOCAL_OPENAI_COMPAT_KEY
+
+general_settings:
+  # Master key protects the proxy admin surface and virtual key management APIs.
+  master_key: os.environ/LITELLM_MASTER_KEY
+
+  # Store model configuration in the database only if you want DB-backed management.
+  # Keeping this false makes file-based config the source of truth.
+  store_model_in_db: false
+
+  # Database-backed features such as spend tracking, teams, users, and virtual keys
+  # require DATABASE_URL in the environment even if it is not written inline here.
+
+litellm_settings:
+  # Keep provider TLS verification on by default. Only disable for controlled labs.
+  ssl_verify: true
+
+  # Enable JSON logs when you want structured shipping into Loki, ELK, or similar.
+  json_logs: false
+
+  # Set callbacks only after you have an actual sink wired in.
+  success_callback: []
+  failure_callback: []
+
+router_settings:
+  # Fail fast when a provider is unavailable instead of hanging long enough to
+  # make the caller think the whole gateway is dead.
+  timeout: 60
+
+  # Retries are useful for flaky upstream APIs, but too many retries hide bad behavior.
+  num_retries: 2

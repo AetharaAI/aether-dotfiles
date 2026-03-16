@@ -1,0 +1,11 @@
+version: 1
+pricing:
+  package_model:
+    - pilot
+    - production_business_line
+    - private_or_sovereign
+  pricing_rule: price_outcome_then_check_cost_floor
+  current_gap: concrete_dollar_values_not_finalized
+  files:
+    - finance/pricing-model.md
+    - sales/voice-agent-packages.md

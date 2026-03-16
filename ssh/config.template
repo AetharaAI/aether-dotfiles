@@ -1,0 +1,55 @@
+# config.template
+# Purpose: Starting point for a multi-host SSH config you can safely adapt.
+# Usage: copy to ~/.ssh/config, then fix hostnames, users, and key paths.
+
+# Global defaults keep the per-host blocks short and consistent.
+Host *
+  ServerAliveInterval 30
+  ServerAliveCountMax 3
+  TCPKeepAlive yes
+  IdentitiesOnly yes
+  AddKeysToAgent yes
+  Compression yes
+  ForwardAgent no
+  # StrictHostKeyChecking ask is a safe default for personal infrastructure.
+  StrictHostKeyChecking ask
+
+# Homelab or VM host with a dedicated key.
+Host miniio
+  HostName 100.83.254.6
+  User ubuntu
+  Port 22
+  IdentityFile ~/.ssh/id_ed25519_homelab
+
+# Public VPS reachable by DNS name.
+Host app-prod
+  HostName app-prod.example.com
+  User deploy
+  IdentityFile ~/.ssh/id_ed25519_prod
+
+# Jump host pattern for private boxes behind a bastion.
+Host bastion
+  HostName bastion.example.com
+  User ubuntu
+  IdentityFile ~/.ssh/id_ed25519_prod
+
+Host private-db
+  HostName 10.10.20.15
+  User ubuntu
+  IdentityFile ~/.ssh/id_ed25519_prod
+  ProxyJump bastion
+
+# Non-standard port example because it comes up often on lab gear.
+Host edge-router
+  HostName router.example.net
+  User admin
+  Port 2222
+  IdentityFile ~/.ssh/id_ed25519_edge
+
+# Temporary tunnel-oriented profile. Keep agent forwarding disabled unless a
+# workflow truly requires it, because forwarded agents expand blast radius.
+Host litellm-ui
+  HostName 100.83.254.6
+  User ubuntu
+  IdentityFile ~/.ssh/id_ed25519_homelab
+  LocalForward 4000 127.0.0.1:4000

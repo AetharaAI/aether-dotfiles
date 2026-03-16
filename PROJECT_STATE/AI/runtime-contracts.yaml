@@ -1,0 +1,27 @@
+version: 1
+contracts:
+  repo_usage:
+    description: this_repo_is_a_tooling_and_runbook_repo_not_a_runtime_owner
+    guarantees:
+      - root_docs_exist_for_fast_orientation
+      - PROJECT_STATE_AI_is_machine_readable_and_secret_free
+      - operator_templates_remain_copy_pasteable
+  update_contract:
+    when_operating_truth_changes:
+      - update TRUTH.md
+      - update OPERATING_DOCS/LAST_UPDATED.md
+      - update OPERATING_DOCS/PROJECT_STATE.md
+      - update PROJECT_STATE/AI/current-state.yaml
+    when_structure_changes:
+      - update OPERATING_DOCS/ARCHITECTURE.md
+      - update PROJECT_STATE/HUMAN/Architecture-Overview.md
+      - update PROJECT_STATE/AI/repo-map.yaml
+    when_usage_contracts_change:
+      - update OPERATING_DOCS/DEPLOYMENT.md
+      - update PROJECT_STATE/HUMAN/Runtime-Contracts.md
+      - update PROJECT_STATE/AI/runtime-contracts.yaml
+  safety:
+    rules:
+      - no_secrets_in_docs
+      - no_private_ips_or_credentials_in_public_safe_docs
+      - mark_not_applicable_instead_of_deleting_sections_when_standardizing

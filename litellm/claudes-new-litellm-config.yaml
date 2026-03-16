@@ -1,0 +1,266 @@
+############################################
+# MODELS (L40S-90 active set)
+############################################
+model_list:
+
+  # ── Core Reasoning ──────────────────────
+
+  - model_name: qwen3.5-35b
+    litellm_params:
+      model: openai/qwen3.5-35b
+      api_base: http://qwen35-35b:8000/v1
+      api_key: "EMPTY"
+      max_tokens: 4096
+      input_cost_per_token: 0.0000001
+      output_cost_per_token: 0.0000002
+    model_info:
+      supports_vision: true
+      supports_function_calling: true
+
+  - model_name: qwen3.5-9b
+    litellm_params:
+      model: openai/qwen3.5-9b
+      api_base: http://qwen35-9b:8000/v1
+      api_key: "EMPTY"
+      max_tokens: 4096
+      input_cost_per_token: 0.0000001
+      output_cost_per_token: 0.0000002
+    model_info:
+      supports_vision: true
+      supports_function_calling: true
+
+  - model_name: qwen3.5-4b
+    litellm_params:
+      model: openai/qwen3.5-4b
+      api_base: http://qwen3.5-4b:8000/v1
+      api_key: "EMPTY"
+      max_tokens: 4096
+      input_cost_per_token: 0.0000001
+      output_cost_per_token: 0.0000002
+    model_info:
+      supports_vision: true
+      supports_function_calling: true
+
+  - model_name: qwen3.5-2b
+    litellm_params:
+      model: openai/qwen3.5-2b
+      api_base: http://qwen3.5-2b:8000/v1
+      api_key: "EMPTY"
+      max_tokens: 2048
+      input_cost_per_token: 0.0000001
+      output_cost_per_token: 0.0000002
+    model_info:
+      supports_vision: true
+      supports_function_calling: true
+
+  # DavidAU/Qwen3.5-9B-Claude-4.6-HighIQ-INSTRUCT-HERETIC-UNCENSORED
+  - model_name: qwen3.5-9b-h
+    litellm_params:
+      model: openai/qwen3.5-9b-h
+      api_base: http://qwen3.5-9b-h:8000/v1
+      api_key: "EMPTY"
+      max_tokens: 4096
+      input_cost_per_token: 0.0000001
+      output_cost_per_token: 0.0000002
+    model_info:
+      supports_vision: true
+      supports_function_calling: true
+
+  # ── Code ────────────────────────────────
+
+  - model_name: jan-code-4b
+    litellm_params:
+      model: openai/jan-code-4b
+      api_base: http://jan-code-4b:8000/v1
+      api_key: "EMPTY"
+      max_tokens: 2048
+      input_cost_per_token: 0.0000001
+      output_cost_per_token: 0.0000002
+    model_info:
+      supports_function_calling: true
+
+  - model_name: nanbeige4-3b-thinking
+    litellm_params:
+      model: openai/nanbeige4-3b-thinking
+      api_base: http://nanbeige4-3b-thinking:8000/v1
+      api_key: "EMPTY"
+      max_tokens: 2048
+      input_cost_per_token: 0.0000001
+      output_cost_per_token: 0.0000002
+    model_info:
+      supports_function_calling: true
+
+  # ── Vision ──────────────────────────────
+
+  - model_name: minicpm-v
+    litellm_params:
+      model: openai/minicpm-v
+      api_base: http://minicpm-v:8000/v1
+      api_key: "EMPTY"
+      max_tokens: 2048
+      input_cost_per_token: 0.0000001
+      output_cost_per_token: 0.0000002
+    model_info:
+      supports_vision: true
+      supports_function_calling: true
+
+  - model_name: redqwen-vl
+    litellm_params:
+      model: openai/redqwen-vl
+      api_base: http://redqwen-vl:8000/v1
+      api_key: "EMPTY"
+      max_tokens: 2048
+      input_cost_per_token: 0.0000001
+      output_cost_per_token: 0.0000002
+    model_info:
+      supports_vision: true
+      supports_function_calling: true
+
+  # ── Security ────────────────────────────
+
+  - model_name: cisco-sec
+    litellm_params:
+      model: openai/cisco-sec
+      api_base: http://cisco-sec:8000/v1
+      api_key: "EMPTY"
+      max_tokens: 2048
+      input_cost_per_token: 0.0000001
+      output_cost_per_token: 0.0000002
+    model_info:
+      supports_vision: true
+      supports_function_calling: true
+
+  - model_name: vulnllm-r-7b
+    litellm_params:
+      model: openai/vulnllm-r-7b
+      api_base: http://vulnllm-r-7b:8000/v1
+      api_key: "EMPTY"
+      max_tokens: 1024
+      input_cost_per_token: 0.0000001
+      output_cost_per_token: 0.0000002
+    model_info:
+      supports_function_calling: true
+
+  # ── Voice (testing) ─────────────────────
+
+  - model_name: phi-4-instruct
+    litellm_params:
+      model: openai/phi-4-instruct
+      api_base: http://phi-4-instruct:8000/v1
+      api_key: "EMPTY"
+      max_tokens: 2048
+      input_cost_per_token: 0.0000001
+      output_cost_per_token: 0.0000002
+
+############################################
+# GENERAL SETTINGS
+############################################
+general_settings:
+  master_key: ${MASTER_KEY}
+  app_id: aether-os-web
+  disable_auth: true
+  enable_key_management: true
+  database_url: "${DATABASE_URL}"
+  store_model_in_db: true
+  use_redis_transaction_buffer: true
+  redis_url: redis://redis:6379/0
+
+############################################
+# ROUTER SETTINGS
+############################################
+router_settings:
+  routing_strategy: "least-busy"
+  num_retries: 3
+  timeout: 120
+  retry_after: 5
+  allowed_fails: 3
+  cooldown_time: 60
+
+  redis_host: "redis"
+  redis_port: 6379
+
+  cache_params:
+    type: "redis"
+    host: "redis"
+    port: 6379
+    namespace: "litellm.caching.caching"
+    ttl: 86400
+
+  enable_pre_call_checks: true
+
+  fallbacks:
+    - vulnllm-r-7b: ["cisco-sec"]
+    - minicpm-v: ["redqwen-vl", "qwen3.5-9b"]
+    - cisco-sec: ["qwen3.5-9b"]
+
+############################################
+# LITELLM SETTINGS
+############################################
+litellm_settings:
+  cache: true
+  cache_params:
+    type: "redis"
+    host: "redis"
+    port: 6379
+    namespace: "litellm.caching.caching"
+    ttl: 86400
+
+  drop_params: true
+  allow_requests_on_db_unavailable: true
+  litellm_dashboard: true
+  ui: true
+  enable_prefix_caching: true
+
+  mcp_aliases:
+    "fs": "filesystem_mcp"
+    "think": "sequential_thinking_mcp"
+    "search": "brave_search_mcp"
+    "memory": "memory_mcp"
+    "fabric": "fabric_gateway"
+
+############################################
+# MCP SERVERS
+############################################
+mcp_servers:
+
+  filesystem_mcp:
+    transport: "stdio"
+    command: "npx"
+    args: ["-y", "@modelcontextprotocol/server-filesystem", "/aether-data"]
+    description: "Read and write local files - scoped to /aether-data"
+
+  memory_mcp:
+    transport: "stdio"
+    command: "npx"
+    args: ["-y", "@modelcontextprotocol/server-memory"]
+    description: "Persistent agent memory store"
+
+  brave_search_mcp:
+    transport: "stdio"
+    command: "npx"
+    args: ["-y", "@modelcontextprotocol/server-brave-search"]
+    env:
+      BRAVE_API_KEY: "${BRAVE_API_KEY}"
+    description: "Live web search via Brave Search API"
+
+  sequential_thinking_mcp:
+    transport: "stdio"
+    command: "npx"
+    args: ["-y", "@modelcontextprotocol/server-sequential-thinking"]
+    description: "Forces structured step-by-step reasoning"
+
+  # fabric_gateway:
+  #   url: https://fabric.perceptor.us/mcp
+  #   transport: http
+  #   headers:
+  #     Authorization: "Bearer ${FABRIC_API_KEY}"
+
+############################################
+# SEMANTIC STORE (QDRANT)
+############################################
+semantic_store:
+  type: qdrant
+  host: 100.87.16.38
+  port: 6333
+  grpc_port: 6334
+  collection_name: litellm_semantic

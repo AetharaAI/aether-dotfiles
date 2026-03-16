@@ -1,0 +1,19 @@
+version: 1
+business_state:
+  owner: CJ
+  mode: founder_led_operator_sales_transition
+  priority_lane: aether_voice_platform_and_voiceops
+  current_need:
+    - pricing_discipline
+    - vendor_and_node_cost_tracking
+    - legal_hygiene_for_voice_and_telephony
+    - repeatable_sales_motion
+  immediate_assets_present:
+    - business/
+    - finance/
+    - legal/
+    - sales/
+  immediate_gaps:
+    - real_vendor_cost_numbers_still_need_entry
+    - first_20_prospect_list_not_filled
+    - legal_docs_are_outlines_not_lawyer_reviewed

@@ -1,0 +1,96 @@
+version: 1
+project:
+  name: aether-dotfiles
+  type: operator_toolkit_and_docs_slice
+  owner: CJ
+  product_mode: internal_only
+  last_updated: "2026-03-12 07:13:19 EDT (-0400)"
+repo_role:
+  primary_function:
+    - shell_and_operator_templates
+    - access_and_troubleshooting_runbooks
+    - repo_local_project_state_seed
+    - aetherpro_local_infra_context
+    - solo_founder_operator_sanity_layer
+  current_shift:
+    from: generic_dotfiles_scaffold
+    to: aetherpro_operator_control_slice_and_founder_sanity_layer
+state:
+  maturity: scaffolded_but_useful
+  highest_value_present:
+    - standardized_root_docs
+    - standardized_PROJECT_STATE_package
+    - practical_bootstrap_and_ops_templates
+    - local_infra_context_docs
+    - business_finance_legal_sales_seed_docs
+    - shared_shell_ergonomics_documented
+    - shared_docker_aliases_documented
+    - canonical_alias_scan_doc_present
+  known_gaps:
+    - operations_docs_are_still_mostly_generic
+    - only_l40s_90_has_a_deep_gpu_node_snapshot
+    - no_voiceops_or_twilio_runbooks_yet
+    - no_local_service_registry_yet
+    - most_finance_tables_still_need_real_numbers
+    - sales_target_list_still_needs_real_prospects
+source_documents:
+  truth_index: TRUTH.md
+  topology: OPERATING_DOCS/AETHERPRO_INFRA_TOPOLOGY.md
+  voice_platform_handoff: OPERATING_DOCS/AETHERPRO_VOICE_PLATFORM_TECHNICAL_HANDOFF_2026-03-09.md
+  task_queue_and_automation_notes: OPERATING_DOCS/TASK_QUEUE_AND_AUTOMATION_NOTES.md
+  vision_board: OPERATING_DOCS/VISION_BOARD.md
+  founder_registry: random-notes/FOUNDER-STARTER-REGISTRY.md
+  operating_dossier: DOSSIER/OPERATING_DOSSIER.md
+  business_legal_brief: Business-&-Legal-additions.md
+  node_snapshot_l40s_90: gpu-nodes/L40S-90/FULL_FILE_TREE-03-08-2026.md
+  zsh_alias_reference: zsh/ALIASES.md
+  alias_brainstorm_source: Alias-&-Scrits-doc.md
+tracked_domains:
+  - asr.aetherpro.us
+  - tts.aetherpro.us
+  - operations.aetherpro.us
+  - api.aetherpro.tech
+  - triad.aetherpro.tech
+  - studio.aetherpro.us
+  - voice.aetherpro.us
+tracked_nodes:
+  - L40S-180
+  - L40S-90
+  - L4-360
+  - C3-32
+  - R3-64
+inventory:
+  business_state_present: true
+  gpu_node_snapshots_present:
+    - L40S-90
+  gpu_node_snapshot_placeholders:
+    - L40S-180
+    - L4-360
+known_substrates:
+  - multichannel_agent_harness_typescript_pnpm_openai_compatible
+active_work_queue:
+  - fix_voice_studio_api_v1_vs_v1_route_prefix_mismatch
+  - document_multichannel_agent_harness_and_polymorph_demo_direction
+  - electrical_docs_embeddings_ready_pending_qdrant_upsert
+  - confirm_and_use_minimax_coding_plan_quota
+  - burn_minimax_api_balance_on_useful_work
+capacity_notes:
+  - three_qwen_3_5_cloud_models_already_running_and_available_for_background_work
+  - minimax_api_balance_reported_as_50_80_usd
+  - minimax_coding_quota_reported_as_high_but_needs_confirmation
+integration_notes:
+  - multichannel_agent_harness_current_adapter_is_telegram
+  - multichannel_agent_harness_last_known_e2e_path_used_l40s_90_via_litellm
+  - polymorph_is_currently_the_more_likely_demo_surface_target_than_aetheros
+  - voice_studio_warmup_failure_confirmed_as_frontend_api_prefix_mismatch_blocked_by_nginx
+next_actions:
+  - rewrite_generic_runbooks_around_actual_aetherpro_nodes_and_surfaces
+  - add_voiceops_and_twilio_docs
+  - replace_business_and_finance_placeholders_with_real_numbers_and_customers
+  - capture_multichannel_agent_harness_repo_path_provider_selector_and_adapter_map
+  - audit_voice_studio_ui_actions_for_api_v1_vs_v1_route_mismatch
+  - document_electrical_docs_collection_name_payload_schema_and_upsert_flow
+  - ingest_l40s_180_and_l4_360_snapshots_when_available
+  - keep_last_updated_md_and_ai_state_in_sync
+  - keep_shared_gpu_box_aliases_documented_when_operator_defaults_change
+  - promote_candidate_aliases_only_after_real_box_usage_confirms_they_help

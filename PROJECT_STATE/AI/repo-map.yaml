@@ -1,0 +1,37 @@
+version: 1
+repo_root:
+  root_docs:
+    - AGENTS.md
+    - README.md
+    - TRUTH.md
+  root_support_docs:
+    - OPERATING_DOCS/README.md
+  operator_template_dirs:
+    - business/
+    - bootstrap/
+    - docker/
+    - finance/
+    - git/
+    - legal/
+    - litellm/
+    - nginx/
+    - operations/
+    - sales/
+    - ssh/
+    - tailscale/
+    - tmux/
+    - zsh/
+  context_dirs:
+    - DOSSIER/
+    - DOSSIER/BUSINESS_STATE/
+    - PROJECT_STATE/
+    - gpu-nodes/
+    - random-notes/
+  key_source_docs:
+    - Business-&-Legal-additions.md
+    - OPERATING_DOCS/AETHERPRO_INFRA_TOPOLOGY.md
+    - OPERATING_DOCS/AETHERPRO_VOICE_PLATFORM_TECHNICAL_HANDOFF_2026-03-09.md
+    - OPERATING_DOCS/TASK_QUEUE_AND_AUTOMATION_NOTES.md
+    - OPERATING_DOCS/VISION_BOARD.md
+    - random-notes/FOUNDER-STARTER-REGISTRY.md
+    - gpu-nodes/L40S-90/FULL_FILE_TREE-03-08-2026.md

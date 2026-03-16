@@ -1,0 +1,12 @@
+version: 1
+pipeline:
+  current_motion: founder_led
+  best_targets:
+    - trades
+    - service_businesses
+    - missed_call_heavy_local_companies
+  current_gap: target_list_not_yet_populated
+  files:
+    - sales/first-customer-target-list.md
+    - sales/discovery-call-script.md
+    - sales/outreach-script.md
