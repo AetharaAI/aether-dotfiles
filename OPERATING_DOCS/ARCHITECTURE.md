@@ -12,20 +12,24 @@ It combines:
 
 ## Major areas
 
-- `bootstrap/`
-  - Ubuntu, VM, Docker-host, and workstation bootstrap scripts
-- `docker/`, `git/`, `nginx/`, `operations/`, `ssh/`, `tailscale/`, `tmux/`, `zsh/`
+- `bootstrap/`, `COMMUNICATION/`, `docker/`, `git/`, `nginx/`, `operations/`, `scripts/`, `ssh/`, `tailscale/`, `tmux/`, `zsh/`
   - practical operator templates and cheat sheets
 - `litellm/`
   - local LiteLLM deployment/template notes
+- `products/`
+  - product-specific working directories with predictable `notes/`
+- `notes/`
+  - current work, incident captures, and scratch material
+- `artifacts/`
+  - generated outputs, samples, screenshots, and experiment byproducts
+- `standards/`
+  - reusable truth/documentation standards moved out of the root
+- `cpu-nodes/`, `gpu-nodes/`, `manifests/`, `model-inventory/`, `modelcards/`
+  - fleet references, inventories, node mirrors, and model metadata
 - `DOSSIER/`
   - local copy of higher-order operating standards and registries
 - `PROJECT_STATE/`
   - canonical local machine-readable and human-readable current state
-- `gpu-nodes/`
-  - node snapshots and inventory sources
-- `random-notes/`
-  - founder-level working notes that still contain useful signal
 
 ## Current design rule
 

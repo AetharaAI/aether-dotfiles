@@ -11,18 +11,24 @@ It started as a practical dotfiles/runbook repo and is now expanding into a foun
 
 ## Major areas
 
-- `bootstrap/`, `docker/`, `git/`, `nginx/`, `operations/`, `ssh/`, `tailscale/`, `tmux/`, `zsh/`
+- `bootstrap/`, `COMMUNICATION/`, `docker/`, `git/`, `nginx/`, `operations/`, `scripts/`, `ssh/`, `tailscale/`, `tmux/`, `zsh/`
   - reusable practical operator content
 - `litellm/`
   - local gateway/config templates and notes
+- `products/`
+  - product-specific working directories with predictable `notes/` folders
+- `notes/`
+  - current work, incident captures, and low-friction scratch material
+- `artifacts/`
+  - generated outputs, samples, exports, and experiment byproducts
+- `standards/`
+  - reusable truth/documentation standards moved out of the root
+- `cpu-nodes/`, `gpu-nodes/`, `manifests/`, `model-inventory/`, `modelcards/`
+  - fleet references, inventories, and model/operator metadata
 - `DOSSIER/`
   - source operating standards and broader registries
 - `PROJECT_STATE/`
   - repo-local current truth
-- `gpu-nodes/`
-  - host snapshots and node context
-- `random-notes/`
-  - founder working notes with still-useful operational signal
 
 ## Design boundary
 

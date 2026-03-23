@@ -4,7 +4,7 @@ project:
   type: operator_toolkit_and_docs_slice
   owner: CJ
   product_mode: internal_only
-  last_updated: "2026-03-12 07:13:19 EDT (-0400)"
+  last_updated: "2026-03-23 10:33:05 EDT (-0400)"
 repo_role:
   primary_function:
     - shell_and_operator_templates
@@ -26,6 +26,7 @@ state:
     - shared_shell_ergonomics_documented
     - shared_docker_aliases_documented
     - canonical_alias_scan_doc_present
+    - products_notes_artifacts_standards_split_present
   known_gaps:
     - operations_docs_are_still_mostly_generic
     - only_l40s_90_has_a_deep_gpu_node_snapshot
@@ -33,18 +34,22 @@ state:
     - no_local_service_registry_yet
     - most_finance_tables_still_need_real_numbers
     - sales_target_list_still_needs_real_prospects
+    - legacy_duplicate_manifests_still_exist_under_gpu_nodes
 source_documents:
   truth_index: TRUTH.md
   topology: OPERATING_DOCS/AETHERPRO_INFRA_TOPOLOGY.md
   voice_platform_handoff: OPERATING_DOCS/AETHERPRO_VOICE_PLATFORM_TECHNICAL_HANDOFF_2026-03-09.md
   task_queue_and_automation_notes: OPERATING_DOCS/TASK_QUEUE_AND_AUTOMATION_NOTES.md
   vision_board: OPERATING_DOCS/VISION_BOARD.md
-  founder_registry: random-notes/FOUNDER-STARTER-REGISTRY.md
+  founder_registry: notes/random/FOUNDER-STARTER-REGISTRY.md
   operating_dossier: DOSSIER/OPERATING_DOSSIER.md
-  business_legal_brief: Business-&-Legal-additions.md
+  business_legal_brief: notes/random/business-and-legal-additions-source.md
   node_snapshot_l40s_90: gpu-nodes/L40S-90/FULL_FILE_TREE-03-08-2026.md
   zsh_alias_reference: zsh/ALIASES.md
-  alias_brainstorm_source: Alias-&-Scrits-doc.md
+  alias_brainstorm_source: zsh/alias-and-scripts-source.md
+  operator_control_doc: OPERATING_DOCS/AETHERPRO_OPERATOR_CONTROL_DOC.md
+  products_index: products/README.md
+  workstation_access_pattern: OPERATING_DOCS/WORKSTATION-ACCESS-PATTERN.md
 tracked_domains:
   - asr.aetherpro.us
   - tts.aetherpro.us
@@ -83,6 +88,8 @@ integration_notes:
   - multichannel_agent_harness_last_known_e2e_path_used_l40s_90_via_litellm
   - polymorph_is_currently_the_more_likely_demo_surface_target_than_aetheros
   - voice_studio_warmup_failure_confirmed_as_frontend_api_prefix_mismatch_blocked_by_nginx
+  - windows_sidecar_is_approved_for_vm_ssh_access_via_tailscale_and_ssh_keys
+  - rustdesk_is_the_current_desktop_control_path_into_windows_sidecar
 next_actions:
   - rewrite_generic_runbooks_around_actual_aetherpro_nodes_and_surfaces
   - add_voiceops_and_twilio_docs

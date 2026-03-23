@@ -112,7 +112,7 @@ HTTP 200 | total 0.293117s
 > Host: api.aetherpro.tech
 > user-agent: curl/7.81.0
 > accept: */*
-> authorization: Bearer sk-aether-sovereign-master-key-2026
+> authorization: Bearer REDACTED_AETHER_MASTER_KEY
 > content-type: application/json
 > 
 * TLSv1.2 (IN), TLS header, Supplemental data (23):

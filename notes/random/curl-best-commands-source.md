@@ -1,10 +1,10 @@
 Yep. `curl` has **a stupid number of flags**, so “all of them” is man-page territory, not human territory. The useful move is a **founder-grade cheat sheet**: the flags you’ll actually use, plus copy-paste templates for your OpenAI-compatible endpoint.
 
 ## Core `curl` flags you’ll actually care about
-postgresql://litellm_admin:litellm_admin_2026_infra@100.87.16.38:5432/litellm_db
-sk-aether-sovereign-master-key-2026
+${DATABASE_URL}
+REDACTED_AETHER_MASTER_KEY
 ➜  ~ export AETHER_BASE="https://api.aetherpro.tech/v1"
-export AETHER_KEY="sk-aether-sovereign-master-key-2026"
+export AETHER_KEY="REDACTED_AETHER_MASTER_KEY"
 ### Request method / body
 
 ```bash

@@ -5,10 +5,10 @@ Purpose: canonical, scan-first alias list for this repo so you can open one file
 ## How to use this doc
 
 - Promoted means the command already exists in the executable shell files under `zsh/`.
-- Candidate means it came out of `Alias-&-Scrits-doc.md` and looks useful, but has not been promoted into the shared shell defaults yet.
+- Candidate means it came out of `zsh/alias-and-scripts-source.md` and looks useful, but has not been promoted into the shared shell defaults yet.
 - Compatibility means it exists today, but it is not necessarily the preferred first alias to reach for.
 - Executable source files live in `zsh/system-aliases.zsh`, `zsh/docker-aliases.zsh`, and `zsh/git-aliases.zsh`.
-- Brainstorm/source input currently lives in `Alias-&-Scrits-doc.md`.
+- Brainstorm/source input currently lives in `zsh/alias-and-scripts-source.md`.
 
 ## GPU
 

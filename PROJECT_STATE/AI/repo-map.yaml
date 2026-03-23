@@ -7,6 +7,7 @@ repo_root:
   root_support_docs:
     - OPERATING_DOCS/README.md
   operator_template_dirs:
+    - COMMUNICATION/
     - business/
     - bootstrap/
     - docker/
@@ -17,21 +18,31 @@ repo_root:
     - nginx/
     - operations/
     - sales/
+    - scripts/
     - ssh/
     - tailscale/
     - tmux/
     - zsh/
   context_dirs:
+    - artifacts/
+    - cpu-nodes/
     - DOSSIER/
     - DOSSIER/BUSINESS_STATE/
     - PROJECT_STATE/
+    - manifests/
+    - model-inventory/
+    - modelcards/
+    - notes/
+    - products/
+    - standards/
     - gpu-nodes/
-    - random-notes/
   key_source_docs:
-    - Business-&-Legal-additions.md
     - OPERATING_DOCS/AETHERPRO_INFRA_TOPOLOGY.md
     - OPERATING_DOCS/AETHERPRO_VOICE_PLATFORM_TECHNICAL_HANDOFF_2026-03-09.md
     - OPERATING_DOCS/TASK_QUEUE_AND_AUTOMATION_NOTES.md
     - OPERATING_DOCS/VISION_BOARD.md
-    - random-notes/FOUNDER-STARTER-REGISTRY.md
+    - OPERATING_DOCS/AETHERPRO_OPERATOR_CONTROL_DOC.md
+    - notes/random/FOUNDER-STARTER-REGISTRY.md
+    - notes/random/business-and-legal-additions-source.md
+    - products/README.md
     - gpu-nodes/L40S-90/FULL_FILE_TREE-03-08-2026.md

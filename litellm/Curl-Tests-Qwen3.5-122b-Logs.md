@@ -25,7 +25,7 @@
   }
 }
 ➜  ~ export AETHER_BASE="https://api.blackboxaudio.tech/v1"
-export AETHER_KEY="sk-aether-master-pro"
+export AETHER_KEY="REDACTED_AETHER_API_KEY"
 export MODEL="openai/qwen3.5-122"
 ➜  ~ curl -sS "$AETHER_BASE/chat/completions" \            
   -H "Authorization: Bearer $AETHER_KEY" \
